@@ -2,6 +2,8 @@
 import sys
 import subprocess
 
+import utils.transport
+import utils.session
 def main():
     print("=== Running all production-ready tests via pytest ===")
     result = subprocess.run(["pytest", "tests/unit", "tests/functional", "tests/performance", "tests/simulation", "-v"], capture_output=False)
